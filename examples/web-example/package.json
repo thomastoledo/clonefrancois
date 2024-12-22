@@ -1,16 +1,16 @@
 {
-  "name": "web-example",
+  "name": "clonefrancois-web-example",
   "version": "1.0.0",
-  "description": "Example for using this lib in a frontend application",
+  "description": "Web example for clonefrancois",
   "private": true,
+  "dependencies": {
+    "clonefrancois": "file:../../dist/esm"
+  },
   "devDependencies": {
-    "typescript": "^5.7.2",
-    "vite": "^4.0.0"
+    "vite": "^4.0.0",
+    "typescript": "^5.7.2"
   },
   "scripts": {
     "start": "vite"
-  },
-  "dependencies": {
-  "clonefrancois": "file:../../dist/esm"
-}
+  }
 }

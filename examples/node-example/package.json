@@ -4,13 +4,13 @@
   "description": "Example for using this lib in a Node.js application",
   "private": true,
   "dependencies": {
-    "cheesenan": "file:../../dist/esm"
+    "clonefrancois": "file:../../dist/cjs"
   },
   "devDependencies": {
-    "ts-node": "^10.9.2",
+    "tsimp": "^2.0.12",
     "typescript": "^5.7.2"
   },
   "scripts": {
-    "start": "ts-node index.ts"
+    "start": "tsimp index.ts"
   }
 }

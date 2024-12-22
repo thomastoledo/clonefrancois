@@ -2,7 +2,9 @@
     "extends": "./tsconfig.json",
     "compilerOptions": {
         "module": "ESNext",
-        "moduleResolution": "node",
-        "outDir": "./dist/esm"
+        "moduleResolution": "Node",
+        "outDir": "./dist/esm",
+        "declaration": true,
+        "declarationMap": true
     }
 }
