@@ -1,25 +1,63 @@
 {
   "name": "clonefrancois",
-  "version": "0.0.3",
-  "description": "Clone François aims to clone anything",
-  "main": "dist/index.js",
-  "scripts": {
-    "build": "tsc"
-  },
-  "devDependencies": {
-    "typescript": "^5.7.2"
-  },
+  "version": "0.0.4",
   "keywords": [
     "js",
-    "clone",
-    "deepclone",
+    "javascript",
     "utility",
-    "utils"
+    "typescript",
+    "deep clone",
+    "clone object",
+    "clone array",
+    "JavaScript utility",
+    "deep copy",
+    "clone Map",
+    "clone Set",
+    "recursive clone",
+    "circular reference",
+    "data structure cloning"
   ],
+  "description": "clonefrancois is a lightweight and efficient utility for deep cloning JavaScript objects, arrays, and other complex data structures. It handles edge cases such as circular references, Date, Map, Set, and custom objects, ensuring a robust and comprehensive cloning solution.",
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.2",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "npm run test && npm run build:cjs && npm run build:esm",
+    "build:cjs": "tsc --project tsconfig.cjs.json",
+    "build:esm": "tsc --project tsconfig.esm.json",
+    "build:examples": "npm run build && cd examples/node-example && npm install && cd ../web-example && npm install",
+    "test": "jest",
+    "prepare": "npm run build",
+    "pack": "npm pack"
+  },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/thomastoledo/CloneFrancois.git"
+    "url": "git+https://github.com/thomastoledo/Clonefrancois.git"
   },
   "author": "Thomas TOLEDO",
-  "license": "MIT"
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/thomastoledo/Clonefrancois/issues"
+  },
+  "homepage": "https://github.com/thomastoledo/Clonefrancois#readme"
 }
